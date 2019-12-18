@@ -1,1 +1,0 @@
-* [How to remove unneccesary checkboxes](./How-to-remove-unneccesary-checkboxes)
