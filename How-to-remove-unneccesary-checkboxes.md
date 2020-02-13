@@ -1,10 +1,3 @@
-Remove the prefill of the checkbox field
-
-typoscript
-```
-lib.dp_cookieconsent.settings.checkboxes.marketing >
-```
-
 Change the Template and remove the Checkbox
 ```html
 <div class="dp--cookie-check" xmlns:f="http://www.w3.org/1999/html">
