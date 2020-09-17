@@ -1,6 +1,6 @@
 Constant
 ```
- plugin.tx_cookieconsent.tracking.googleAnalytics = XXXXX
+ plugin.tx_cookieconsent.tracking.googleAnalytics = UA-XXXXX
 ```
 
 Setup
