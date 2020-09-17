@@ -20,7 +20,7 @@ page.headerData.997 {
 	20.value = {$plugin.tx_cookieconsent.tracking.googleAnalytics}
 	20.wrap (
 <!-- Global site tag (gtag.js) - Google Analytics -->
-<script>
+<script data-ignore="1" >
     /* Google Analytics Optout */
     var gaProperty = '#';
     var disableStr = 'ga-disable-' + gaProperty;
