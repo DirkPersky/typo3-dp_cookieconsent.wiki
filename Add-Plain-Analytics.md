@@ -8,7 +8,7 @@ Setup
 page.headerData.997 = COA
 page.headerData.997 {
 	10 = TEXT
-	10.value = {$plugin.tx_csseo.tracking.googleAnalytics}
+	10.value = {$plugin.tx_cookieconsent.tracking.googleAnalytics}
 	10.wrap (
 <!-- Global site tag (gtag.js) - Google Analytics -->
 <script data-ignore="1" data-cookieconsent="statistics" type="text/plain" async src="https://www.googletagmanager.com/gtag/js?id=#"></script>
@@ -17,7 +17,7 @@ page.headerData.997 {
 	10.required = 1
 
 	20 = TEXT
-	20.value = {$plugin.tx_csseo.tracking.googleAnalytics}
+	20.value = {$plugin.tx_cookieconsent.tracking.googleAnalytics}
 	20.wrap (
 <!-- Global site tag (gtag.js) - Google Analytics -->
 <script>
@@ -36,7 +36,7 @@ page.headerData.997 {
 	20.required = 1
 
 	30 = TEXT
-	30.value = {$plugin.tx_csseo.tracking.googleAnalytics}
+	30.value = {$plugin.tx_cookieconsent.tracking.googleAnalytics}
 	30.wrap (
 <script data-ignore="1" data-cookieconsent="statistics" type="text/plain">
     /* Google Analytics Optout */
