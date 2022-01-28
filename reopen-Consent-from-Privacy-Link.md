@@ -1,3 +1,3 @@
 ```html
-<a href="javascript:window.DPCookieConsent.popup.open();">clicky</a>
+<a href="javascript:window.DPCookieConsent.popup.revoke();">clicky</a>
 ```
