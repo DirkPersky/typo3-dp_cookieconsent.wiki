@@ -172,5 +172,34 @@ go_maps_ext/Partials/Maps/Assign.html
 ``` 
 
 
-Change Plugin Settings:
+go_maps_ext/Partials/Templates/Show.html
+```html
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
+<f:layout name="Default"/>
+<!-- Keep the id and the js-classes -->
+<f:section name="Main">
+    <f:if condition="{settings.preview.enabled}">
+        <f:render partial="Preview" arguments="{_all}"/>
+    </f:if>
+    <dp-content data-cookieconsent="marketing" class="dp--iframe" >
+        <div class="js-gme-container">
+            <f:if condition="{map.showForm}">
+                <f:render partial="Map/Form" arguments="{_all}"/>
+            </f:if>
+            <div class="js-map" id="gme-{map.uid}"></div>
+            <f:render partial="Map/Assign" arguments="{_all}"/>
+            <f:if condition="{map.showCategories}">
+                <f:render partial="Map/Categories" arguments="{_all}"/>
+            </f:if>
+            <f:if condition="{map.showAddresses}">
+                <f:render partial="Map/Addresses" arguments="{_all}"/>
+            </f:if>
+        </div>
+    </dp-content>
+</f:section>
+</html>
+```
+
+
+Change Plugin Settings:<br/>
 ![image](https://user-images.githubusercontent.com/1736266/203122694-587bbe75-5c11-4385-bda5-cdf5f0d339df.png)
