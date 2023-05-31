@@ -15,7 +15,7 @@ page.headerData.997 {
 	)
 	10.wrap.splitChar = #
 	10.required = 1
-
+	
 	20 = TEXT
 	20.value = {$plugin.tx_cookieconsent.tracking.googleAnalytics}
 	20.wrap (
@@ -47,16 +47,14 @@ page.headerData.997 {
     }
 
      /* Google Analytics */
-	window.dataLayer = window.dataLayer || [];
-	function gtag(){dataLayer.push(arguments);}
-	gtag('js', new Date());
-
-	gtag('config', gaProperty, { 'anonymize_ip': true });
+    window.dataLayer = window.dataLayer || []; 
+    function gtag(){dataLayer.push(arguments);} 
+    gtag('js', new Date()); 
+    gtag('config', gaProperty); 
     /* End Google Analytics */
 </script>
 	)
 	30.wrap.splitChar = #
 	30.required = 1
 }
-
 ```
